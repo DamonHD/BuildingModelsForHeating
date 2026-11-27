@@ -429,8 +429,7 @@ SizingPeriod:DesignDay, Winter Design Day in (mid) UK,  !- Design Day Name
 !-   ===========  ALL OBJECTS IN CLASS: SURFACE:HEATTRANSFER ===========
 
 ! DHD20261030: inter-house walls, ie to houses on either side, adiabatic.
-! GROUND FLOOR
-! DHD20261030: split wall to match internal zones.
+! GROUND FLOOR EAST
   BuildingSurface:Detailed,
     IHW SURFACE EAST NORTH,  !- Name
     Wall,                    !- Surface Type
@@ -466,8 +465,7 @@ SizingPeriod:DesignDay, Winter Design Day in (mid) UK,  !- Design Day Name
     0, 0, 0,                 !- X,Y,Z ==> Vertex 3 {m}
     0, 0, 2.3;               !- X,Y,Z ==> Vertex 4 {m}
 
-! FIRST FLOOR
-! DHD20250602: split external wall to match internal zones.
+! FIRST FLOOR EAST
   BuildingSurface:Detailed,
     IWH SURFACE EAST NORTH F1,!- Name
     Wall,                    !- Surface Type
