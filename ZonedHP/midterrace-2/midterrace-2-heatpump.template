@@ -581,24 +581,6 @@ SizingPeriod:DesignDay, Winter Design Day in (mid) UK,  !- Design Day Name
 
 ! FLOOR: essentially lossless.
 ! DHD20250603: floor split to match the rooms/zones.    
-! NW = Z4
-  BuildingSurface:Detailed,
-    EXT SURFACE FLOOR NW,    !- Name
-    Floor,                   !- Surface Type
-    LTFLOOR,                 !- Construction Name
-    Z4,                      !- Zone Name
-    ,                        !- Space Name
-    Ground,                  !- Outside Boundary Condition
-    ,                        !- Outside Boundary Condition Object
-    NoSun,                   !- Sun Exposure
-    NoWind,                  !- Wind Exposure
-    0,                       !- View Factor to Ground
-    4,                       !- Number of Vertices
-    8, 8, 0,                 !- X,Y,Z ==> Vertex 1 {m}
-    8, 4, 0,                 !- X,Y,Z ==> Vertex 2 {m}
-    4, 4, 0,                 !- X,Y,Z ==> Vertex 3 {m}
-    4, 8, 0;                 !- X,Y,Z ==> Vertex 4 {m}
-
 ! NE = Z3
   BuildingSurface:Detailed,
     EXT SURFACE FLOOR NE,    !- Name
@@ -634,24 +616,6 @@ SizingPeriod:DesignDay, Winter Design Day in (mid) UK,  !- Design Day Name
     4, 0, 0,                 !- X,Y,Z ==> Vertex 2 {m}
     0, 0, 0,                 !- X,Y,Z ==> Vertex 3 {m}
     0, 4, 0;                 !- X,Y,Z ==> Vertex 4 {m}
-
-! SW = Z2
-  BuildingSurface:Detailed,
-    EXT SURFACE FLOOR SW,    !- Name
-    Floor,                   !- Surface Type
-    LTFLOOR,                 !- Construction Name
-    Z2,                      !- Zone Name
-    ,                        !- Space Name
-    Ground,                  !- Outside Boundary Condition
-    ,                        !- Outside Boundary Condition Object
-    NoSun,                   !- Sun Exposure
-    NoWind,                  !- Wind Exposure
-    0,                       !- View Factor to Ground
-    4,                       !- Number of Vertices
-    8, 4, 0,                 !- X,Y,Z ==> Vertex 1 {m}
-    8, 0, 0,                 !- X,Y,Z ==> Vertex 2 {m}
-    4, 0, 0,                 !- X,Y,Z ==> Vertex 3 {m}
-    4, 4, 0;                 !- X,Y,Z ==> Vertex 4 {m}
 
 ! INTERNAL FLOOR (G/1): thermal performance matches internal walls, per paper.
 ! Floor split to match the rooms/zones.    
