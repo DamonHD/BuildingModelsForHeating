@@ -497,10 +497,24 @@ SizingPeriod:DesignDay, Winter Design Day in (mid) UK,  !- Design Day Name
     0, 0, 2.3,               !- X,Y,Z ==> Vertex 3 {m}
     0, 0, 4.6;               !- X,Y,Z ==> Vertex 4 {m}
 
+
+
 ! GROUND FLOOR WEST adiabatic
+!Z3
+!    4, 8, 2.3,               !- X,Y,Z ==> Vertex 1 {m}
+!    4, 8, 0,                 !- X,Y,Z ==> Vertex 2 {m}
+!    4, 4, 0,                 !- X,Y,Z ==> Vertex 3 {m}
+!    4, 4, 2.3;               !- X,Y,Z ==> Vertex 4 {m}
+!Z1
+!    4, 4, 2.3,               !- X,Y,Z ==> Vertex 1 {m}
+!    4, 4, 0,                 !- X,Y,Z ==> Vertex 2 {m}
+!    4, 0, 0,                 !- X,Y,Z ==> Vertex 3 {m}
+!    4, 0, 2.3;               !- X,Y,Z ==> Vertex 4 {m}
+
 
 ! FIRST FLOOR WEST adiabatic
-
+! Z7
+! Z5
 
 
 
