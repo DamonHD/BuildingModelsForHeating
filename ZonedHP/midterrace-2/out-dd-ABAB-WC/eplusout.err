@@ -1,0 +1,38 @@
+Program Version,EnergyPlus, Version 24.2.0-94a887817b, YMD=2026.11.10 14:30,
+   ** Severe  ** GetBranchListInput: BranchList="DEMAND BRANCHES", invalid data.
+   **   ~~~   ** ..invalid Branch Name not found="Z2 DEMAND RADIATOR BRANCH".
+   ** Severe  ** GetBranchListInput: BranchList="DEMAND BRANCHES", invalid data.
+   **   ~~~   ** ..invalid Branch Name not found="Z4 DEMAND RADIATOR BRANCH".
+   ** Severe  ** GetBranchListInput: BranchList="DEMAND BRANCHES", invalid data.
+   **   ~~~   ** ..invalid Branch Name not found="Z6 DEMAND RADIATOR BRANCH".
+   ** Severe  ** GetBranchListInput: BranchList="DEMAND BRANCHES", invalid data.
+   **   ~~~   ** ..invalid Branch Name not found="Z8 DEMAND RADIATOR BRANCH".
+   ** Severe  ** GetBranchListInput:  Invalid Input -- preceding condition(s) will likely cause termination.
+   ************* PythonPlugin: Class WeatherCompHeatPumpController imported from: /Users/dhd/git/BuildingModelsForHeating/ZonedHP/midterrace-2/midterrace-2-plugin.py
+   ************* PythonPlugin: Class BaseboardTotalHeatDemand imported from: /Users/dhd/git/BuildingModelsForHeating/ZonedHP/midterrace-2/midterrace-2-plugin.py
+   ** Warning ** ManageSizing: The ZoneComponentLoadSummary report was requested but no sizing objects were found so that report cannot be generated.
+   ** Severe  ** BuildingSurface:Detailed="IHW SURFACE EAST NORTH", invalid Outside Boundary Condition Object=<blank>.
+   **   ~~~   ** ..Outside Boundary Condition="Surface" must be non-blank.
+   **   ~~~   ** ..This surface will become an adiabatic surface - no doors/windows allowed.
+   ** Severe  ** BuildingSurface:Detailed="IWH SURFACE EAST SOUTH", invalid Outside Boundary Condition Object=<blank>.
+   **   ~~~   ** ..Outside Boundary Condition="Surface" must be non-blank.
+   **   ~~~   ** ..This surface will become an adiabatic surface - no doors/windows allowed.
+   ** Severe  ** BuildingSurface:Detailed="EXT SURFACE FLOOR NW", invalid Zone Name="Z4".
+   ** Severe  ** BuildingSurface:Detailed="EXT SURFACE FLOOR SW", invalid Zone Name="Z2".
+   ** Severe  ** BuildingSurface:Detailed="PZ2Z1", invalid Zone Name="Z2".
+   ** Severe  ** BuildingSurface:Detailed="PZ2Z4", invalid Zone Name="Z2".
+   ** Severe  ** BuildingSurface:Detailed="PZ4Z2", invalid Zone Name="Z4".
+   ** Severe  ** BuildingSurface:Detailed="PZ4Z3", invalid Zone Name="Z4".
+   ** Severe  ** BuildingSurface:Detailed="PZ6Z5", invalid Zone Name="Z6".
+   ** Severe  ** BuildingSurface:Detailed="PZ6Z8", invalid Zone Name="Z6".
+   ** Severe  ** BuildingSurface:Detailed="PZ8Z6", invalid Zone Name="Z8".
+   ** Severe  ** BuildingSurface:Detailed="PZ8Z7", invalid Zone Name="Z8".
+   **  Fatal  ** GetSurfaceData: Errors discovered, program terminates.
+   ...Summary of Errors that led to program termination:
+   ..... Reference severe error count=17
+   ..... Last severe error=BuildingSurface:Detailed="PZ8Z7", invalid Zone Name="Z8".
+   ************* Warning:  Node connection errors not checked - most system input has not been read (see previous warning).
+   ************* Fatal error -- final processing.  Program exited before simulations began.  See previous error messages.
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 1 Warning; 0 Severe Errors.
+   ************* EnergyPlus Terminated--Fatal Error Detected. 1 Warning; 17 Severe Errors; Elapsed Time=00hr 00min  0.08sec
