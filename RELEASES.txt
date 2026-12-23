@@ -21,6 +21,12 @@ SIGNIFICANT CHANGES SINCE LAST RELEASE
 RELEASES
 ========
 
+20261223:
+    freezepoint name: V0.1.4 (main)
+    Changes since last freezepoint (developer/mgr initials and brief description):
+    DHD20261217: basic midterrace-2 building structure likely correct.
+
+
 20260331:
     freezepoint name: V0.1.3 (main)
     Changes since last freezepoint (developer/mgr initials and brief description):

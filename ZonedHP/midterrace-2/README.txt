@@ -10,4 +10,4 @@ ie assumed no heat flows because approximately same temperature.
 
 
 
-DHD20261217: basic building structure likely correct.
+DHD20261217: basic midterrace-2 building structure likely correct.
