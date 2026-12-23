@@ -20,7 +20,7 @@ Items to note:
     As bungalow-2 but with an extra level and thus 4 more rooms on top.
  
   * midterrace-2
-    As if LHS of detached-2, adiabatic side-walls, and share room/zone numbering.
+    As if LHS of detached-2, adiabatic side-walls to neighbours, and shared room/zone numbering.
 
 
 All of bungalow-1, bungalow-2, detatched-2 and midterrace-2
